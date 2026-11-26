@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { site } from "@/lib/site";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import FacebookFloat from "@/components/FacebookFloat";
 import JsonLd from "@/components/seo/JsonLd";
 
 const serif = Cormorant_Garamond({
@@ -186,6 +187,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-sans bg-ivory text-ink-800 antialiased">
         <JsonLd data={[legalService, website]} />
         {children}
+        <FacebookFloat />
         <WhatsAppFloat />
       </body>
     </html>
