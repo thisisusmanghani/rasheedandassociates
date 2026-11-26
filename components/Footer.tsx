@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook } from "lucide-react";
 import { site, footerLegalLinks } from "@/lib/site";
 import { practiceAreas } from "@/lib/practiceAreas";
 
@@ -48,6 +48,7 @@ export default function Footer() {
             <li className="flex gap-2"><MapPin className="h-4 w-4 text-gold shrink-0 mt-0.5" /><span>{site.address.line1}, {site.address.line2}, {site.address.city}</span></li>
             <li className="flex gap-2"><Phone className="h-4 w-4 text-gold shrink-0 mt-0.5" /><a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer" className="hover:text-gold">{site.phone}</a></li>
             <li className="flex gap-2"><Mail className="h-4 w-4 text-gold shrink-0 mt-0.5" /><a href={`mailto:${site.email}`} className="hover:text-gold whitespace-nowrap">{site.email}</a></li>
+            <li className="flex gap-2"><Facebook className="h-4 w-4 text-gold shrink-0 mt-0.5" /><a href={site.facebookUrl} target="_blank" rel="noopener noreferrer" className="hover:text-gold">Facebook</a></li>
           </ul>
         </div>
       </div>

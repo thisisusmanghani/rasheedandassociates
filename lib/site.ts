@@ -10,6 +10,7 @@ export const site = {
   phoneRaw: "+923004553477",
   whatsappUrl: "https://wa.me/923004553477",
   email: "rasheedandassociateslahore@gmail.com",
+  facebookUrl: "https://www.facebook.com/people/Rasheed-Associates/100054597858226/",
   address: {
     line1: "Office #9, Second Floor, Fahad Arcade",
     line2: "63, The Mall",

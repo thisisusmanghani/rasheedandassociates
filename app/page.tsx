@@ -53,6 +53,7 @@ const organizationSchema = {
   },
   sameAs: [
     site.url,
+    site.facebookUrl,
   ],
   knowsAbout: [
     "Bail Applications",

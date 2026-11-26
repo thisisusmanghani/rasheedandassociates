@@ -151,7 +151,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     ],
     founder: { "@type": "Person", name: site.founderName, jobTitle: site.founderTitle },
     foundingDate: "2004",
-    sameAs: [],
+    sameAs: [site.facebookUrl],
     openingHoursSpecification: openingHours,
     contactPoint: [{
       "@type": "ContactPoint",
