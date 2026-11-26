@@ -55,6 +55,11 @@ const organizationSchema = {
     site.url,
   ],
   knowsAbout: [
+    "Bail Applications",
+    "Corporate Law",
+    "Company Registration",
+    "Civil Litigation",
+    "Criminal Trials",
     "Criminal Defence",
     "Family Law",
     "Khula",

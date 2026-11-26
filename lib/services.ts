@@ -1,5 +1,5 @@
 import {
-  Gavel, Pill, ShieldCheck, Landmark,
+  Gavel, Scale, Building2, KeyRound, Pill, ShieldCheck, Landmark,
   Users, FileText, Eye,
   type LucideIcon,
 } from "lucide-react";
@@ -12,7 +12,10 @@ export type Service = {
 };
 
 export const services: Service[] = [
-  { slug: "criminal",      title: "Criminal Law",       blurb: "Bail, trial, appeals and high-stakes criminal representation across all courts.",            Icon: Gavel },
+  { slug: "bail",          title: "Bails",              blurb: "Pre-arrest, post-arrest and protective bail, and bail cancellation, before every criminal court.", Icon: KeyRound },
+  { slug: "corporate",     title: "Corporate Cases",    blurb: "Incorporation, governance, SECP compliance, due diligence and shareholder disputes.",         Icon: Building2 },
+  { slug: "civil",         title: "Civil Cases",        blurb: "Property, contracts, recovery suits and declaratory matters before all civil courts.",       Icon: Scale },
+  { slug: "criminal",      title: "Criminal Trials",    blurb: "Trial defence, cross-examination, FIR quashment and criminal appeals across all courts.",    Icon: Gavel },
   { slug: "narcotics",     title: "Narcotics Law",      blurb: "Defence in narcotics and controlled-substance cases from arrest through appellate stages.",   Icon: Pill },
   { slug: "cyber",         title: "Cyber Crime",        blurb: "PECA matters, data privacy, online defamation and FIA Cyber Crime defence.",                  Icon: ShieldCheck },
   { slug: "family",        title: "Family Law",         blurb: "Khula, custody, guardianship, maintenance and dissolution proceedings handled with care.",    Icon: Users },

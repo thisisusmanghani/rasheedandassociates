@@ -18,7 +18,7 @@ export const site = {
   },
   url: "https://rasheedandassociateslahore.me",
   description:
-    "Rasheed & Associates is the best law firm in Lahore led by Advocate M. Rasheed Bhatti at Lahore High Court. Trusted lawyers in Lahore for civil, criminal, family, property, corporate, taxation and constitutional cases in Pakistan. Top-rated Lahore advocates offering expert legal services near you.",
+    "Rasheed & Associates is the best law firm in Lahore led by Advocate M. Rasheed Bhatti at Lahore High Court. Trusted lawyers in Lahore for bail, civil, criminal, family, property, corporate and constitutional cases in Pakistan. Top-rated Lahore advocates offering expert legal services near you.",
 };
 
 export const navLinks = [

@@ -51,7 +51,7 @@ export const locations: Location[] = [
         ],
       },
     ],
-    highlightPracticeSlugs: ["criminal", "property", "family", "constitutional"],
+    highlightPracticeSlugs: ["bail", "criminal", "civil", "property", "family", "corporate", "constitutional"],
     faqs: [
       {
         q: "Where is your law office in Lahore?",
@@ -98,7 +98,7 @@ export const locations: Location[] = [
         ],
       },
     ],
-    highlightPracticeSlugs: ["constitutional", "criminal", "property", "family"],
+    highlightPracticeSlugs: ["constitutional", "bail", "civil", "criminal", "property", "family"],
     faqs: [
       {
         q: "Do you handle cases outside Lahore?",
@@ -145,7 +145,7 @@ export const locations: Location[] = [
         ],
       },
     ],
-    highlightPracticeSlugs: ["constitutional", "criminal"],
+    highlightPracticeSlugs: ["constitutional", "bail", "criminal", "civil"],
     faqs: [
       {
         q: "Are you enrolled as an Advocate of the Lahore High Court?",

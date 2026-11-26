@@ -1,32 +1,16 @@
-"use client";
-import { motion, useInView, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { useEffect, useRef } from "react";
+import { practiceAreas } from "@/lib/practiceAreas";
+
+// Numbers are rendered as plain server HTML (no count-up animation) so that
+// crawlers, link previews and visitors who haven't scrolled yet all see the
+// real figures instead of the animation's starting value of 0.
+const FOUNDED = 2004;
 
 const stats = [
-  { value: 21,   suffix: "+", label: "Years of Practice" },
-  { value: 1500, suffix: "+", label: "Cases Handled"     },
-  { value: 12,   suffix: "",  label: "Practice Areas"    },
-  { value: 98,   suffix: "%", label: "Client Retention"  },
+  { value: new Date().getFullYear() - FOUNDED, suffix: "+", label: "Years of Practice" },
+  { value: 1500,                               suffix: "+", label: "Cases Handled"     },
+  { value: practiceAreas.length,               suffix: "",  label: "Practice Areas"    },
+  { value: 98,                                 suffix: "%", label: "Client Retention"  },
 ];
-
-function Counter({ to, suffix }: { to: number; suffix: string }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-80px" });
-  const mv = useMotionValue(0);
-  const spring = useSpring(mv, { duration: 1800, bounce: 0 });
-  const display = useTransform(spring, (v) => Math.round(v).toLocaleString());
-
-  useEffect(() => {
-    if (inView) mv.set(to);
-  }, [inView, to, mv]);
-
-  return (
-    <span ref={ref} className="inline-flex items-baseline">
-      <motion.span>{display}</motion.span>
-      <span className="text-gold">{suffix}</span>
-    </span>
-  );
-}
 
 export default function Stats() {
   return (
@@ -36,7 +20,10 @@ export default function Stats() {
         {stats.map((s) => (
           <div key={s.label} className="space-y-2">
             <div className="font-serif text-5xl md:text-6xl">
-              <Counter to={s.value} suffix={s.suffix} />
+              <span className="inline-flex items-baseline">
+                <span>{s.value.toLocaleString("en-US")}</span>
+                <span className="text-gold">{s.suffix}</span>
+              </span>
             </div>
             <div className="text-xs md:text-sm uppercase tracking-widestx text-white/60">{s.label}</div>
           </div>

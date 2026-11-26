@@ -141,6 +141,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       { "@type": "Country", name: "Pakistan" },
     ],
     knowsAbout: [
+      "Bail Applications", "Corporate Law", "Civil Litigation", "Criminal Trials",
       "Criminal Defence", "Property Disputes", "Family Law",
       "Constitutional Law", "Writ Petitions", "Cyber Crime / PECA",
     ],
